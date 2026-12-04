@@ -1,12 +1,12 @@
 # Лупонос Дмитрий Валерьевич — разработчик 1С
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/rf-bessome/resume/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf">
-    <b>&#128196; Скачать резюме (PDF)</b>
-  </a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf">посмотреть на GitHub</a>
-</p>
+<div align="center">
+
+[Открыть резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf) | [Скачать резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf)
+
+[dev1c.tech](https://dev1c.tech/) — сайт специалиста разработчика, архитектора 1С, Лупонос Дмитрия
+
+</div>
 
 ---
 
@@ -16,14 +16,11 @@
 
 
 ---
-<p align="center">
-  <a href="https://raw.githubusercontent.com/rf-bessome/resume/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf">
-    <b>&#128196; Скачать резюме (PDF)</b>
-  </a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf">посмотреть на GitHub</a>
-</p>
 
-<p align="center">
-  <a href="https://dev1c.tech/" target="_blank"><b>dev1c.tech</b> - сайт специалиста разработчика, архитектора 1С, Лупонос Дмитрия</a>
-</p>
+<div align="center">
+
+[Открыть резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf) | [Скачать резюме специалиста разработчика, архитектора 1С, Лупонос Дмитрия](https://github.com/rf-bessome/resume/blob/main/Разработчик%20Лупонос%20Дмитрий%20Валерьевич.pdf)
+
+[dev1c.tech](https://dev1c.tech/) — сайт специалиста разработчика, архитектора 1С, Лупонос Дмитрия
+
+</div>
